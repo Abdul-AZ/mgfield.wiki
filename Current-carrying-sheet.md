@@ -1,5 +1,6 @@
-# A closed form analytical expression is used for calculating the magnetic field
+# Calculating Magnetic Field B of a Current Carrying Sheet
 
+A closed form analytical expression is used for calculating the magnetic field for finite current carrying sheets
 The method is derived from the work of the paper outlined below:
 
  [
